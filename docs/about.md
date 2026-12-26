@@ -1,68 +1,68 @@
 ---
-sticky: 5
-date: 2024-12-1
+title: 关于我
+description: 我是 cc，后端开发出身，喜欢给自己和朋友做工具。这里聊聊系统设计、AI 智能体和自托管服务。
+publish: false
+sidebar: false
+outline: 2
+author: false
+date: false
+readingTime: false
+lastUpdated: false
 ---
-# 关于主题
 
-简约风的 Vitepress 博客主题，基于 [vitepress](https://vitepress.dev/) 的自定义主题实现
+<img class="avatar" src="/logo.png" width="96" height="91" alt="" />
 
-![图片](https://img.cdn.sugarat.top/mdImg/MTY3MzE3MDUxOTMwMw==673170519303)
+# 关于我
 
-更多细节见 https://theme.sugarat.top
+我是 **cc**（[@127Wzc](https://github.com/127Wzc)），99 年生，软件工程出身，做了近五年后端开发。
 
-## 已支持功能
-介绍一下主要的，非所有
+最近在折腾 AI Agent 和自托管服务，偶尔写点博客。
 
-* 博客首页
-* 文章列表
-* 精选文章
-* 友链
-* 标签分类
-* 图片预览
-* 搜索（基于[pagefind](https://github.com/cloudcannon/pagefind)支持离线全文搜索）
-* [giscus](https://giscus.app/zh-CN)驱动的评论系统
-* 推荐文章（类似文章目录）
-* 阅读时间计算
-* 全局的提示弹窗 (由 el-alert 驱动)
-* 全局的公告弹窗，支持设置图片，文字，按钮
-* 作品聚合页（为个人作品提供一个展示）
-* tabs（[vitepress-plugin-tabs](https://vitepress-plugins.sapphi.red/tabs/)）
-* 流程图（[vitepress-plugin-mermaid](https://github.com/emersonbottero/vitepress-plugin-mermaid#readme)）
-* RSS
-* 主题色统一
-* 更多可定制的主题样式
+常泡技术论坛和交流群，喜欢和同好聊聊踩过的坑，互相搭把手。
 
-## 规划中功能
-* Valine 评论系统
-* 文章合集（类似于聚合一个内容专题）
-* 文章时间线页面支持
-* 背景图自动更换
-* 首屏铺满slogan，参考reco
+## 开源项目
 
-## 参考项目
-或多或少借鉴&使用了如下的一下开源项目，博客，网站的能力或者UI样式
+::: card
+- title: Yui Chat
+  icon: 💬
+  desc: 给 QQ 群做的智能体，能接着上次的话题聊，也能听懂大白话、帮忙跑指令。
+  link: https://github.com/127Wzc/yui-chat
+  github: https://github.com/127Wzc/yui-chat
+  tags: [TypeScript, Vue 3, MCP, SQLite]
+----
+- title: ImgTag
+  icon: 🏞️
+  desc: 自托管 AI 图库。忘了文件名，搜“一只趴在窗边的猫”也能找回照片。
+  link: https://github.com/127Wzc/ImgTag
+  github: https://github.com/127Wzc/ImgTag
+  tags: [FastAPI, pgvector, Vue 3, MCP]
+----
+- title: Library-python
+  icon: 📚
+  desc: 2020 年上大学时写的「来选座」图书馆抢座脚本，能自动抢当天的空位，也能定时预约第二天的座位。
+  link: https://github.com/127Wzc/Library-python
+  github: https://github.com/127Wzc/Library-python
+  tags: [Python, 已归档]
+:::
 
-* [reco](https://vuepress-theme-reco.recoluan.com/)
-* [掘金](https://juejin.cn/)
-* [surmon](https://surmon.me/) 
-* [@vue/theme](https://github.com/vuejs/theme)
-* [vitest](https://vitest.dev/)
-* [element-plus](https://element-plus.gitee.io/zh-CN/)
-* [charles7c.github.io](https://github.com/Charles7c/charles7c.github.io)
-* [vitepress-blog-zaun](https://github.com/clark-cui/vitepress-blog-zaun)
-* [vuejs/blog](https://github.com/vuejs/blog/tree/main)
-* [列表无限滚动轮播效果](https://code.juejin.cn/pen/7145007064350195748)
+## 之前在公司做了什么
 
-## 主题相关资源
-* 主题地址：https://theme.sugarat.top/
-* 主题包：[@sugarat/theme](https://www.npmjs.com/package/@sugarat/theme)
-* 项目地址：https://github.com/ATQQ/sugar-blog/tree/master/packages/theme
-* 作者博客地址：https://sugarat.top
+**2021.07 – 2026.04**　某国企 · 研发工程师（已离职）
 
+- 2025.11 – 2026.04　业务网盘与数据迁移: 统一化智能文件资源
+- 2023.01 – 2025.11　aPaaS平台建设
+- 2022.03 – 2023.01　研发效能平台-安全审计: 代码、镜像、服务器安全扫描
+- 2021.07 – 2022.03　研发效能平台-流程优化: 版本发布、问题反馈站内信等小模块优化
 
-## 最后
-如果你有建议的 功能&想法 欢迎 私信&评论区 交流
+## 联系我
 
-如果你觉得主题不错，欢迎分享与使用，可以在评论区留下你的网站地址
+[GitHub](https://github.com/127Wzc) · [zhicheng127@gmail.com](mailto:zhicheng127@gmail.com)
 
-笔者后续会单独开个板块展示大家优秀的博客，感谢大家的支持
+<style scoped>
+.avatar {
+  float: right;
+  width: clamp(56px, 16vw, 96px);
+  height: auto;
+  margin: 0 0 12px 16px;
+}
+</style>

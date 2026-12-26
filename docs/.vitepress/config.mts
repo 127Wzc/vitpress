@@ -25,6 +25,8 @@ export default defineConfig({
   // Markdown 配置 - 支持占位符替换（配置来自 site.config.ts）
   markdown: {
     config: (md) => {
+      // 保留主题的项目卡等 Markdown 扩展，再处理站点占位符
+      blogTheme.markdown?.config?.(md);
       const originalRender = md.render.bind(md);
       md.render = (src, env) => {
         // 应用所有替换规则
@@ -105,7 +107,7 @@ export default defineConfig({
       {
         text: "个人服务",
         items: [
-          { text: "个人图床", link: SERVICES.imgbed },
+          { text: "HubProxy", link: SERVICES.hubproxy },
           { text: "个人标签图床", link: SERVICES.imgTagbed },
           { text: "临时邮箱", link: SERVICES.mail },
           { text: "表情包制作文档", link: SERVICES.meme },
@@ -113,7 +115,7 @@ export default defineConfig({
         ]
       },
       {
-        text: "关于主题",
+        text: "关于我",
         link: "/about"
       }
     ],

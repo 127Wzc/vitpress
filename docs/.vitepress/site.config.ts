@@ -11,7 +11,7 @@ export const PIC_URL = `https://pic.${DOMAIN}`;
 
 // 服务域名
 export const SERVICES = {
-    imgbed: `https://imgbed.${DOMAIN}`,
+    hubproxy: `https://hubproxy.${DOMAIN}`,
     imgTagbed: `https://imag-tag.${DOMAIN}`,
     mail: `https://mail.${DOMAIN}`,
     meme: `https://meme.${DOMAIN}/docs`,
