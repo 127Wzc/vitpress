@@ -1,10 +1,10 @@
 ---
+categories: 技术笔记
 isTimeLine: true
 title: MySQL子查询OrderBy失效
 date: 2022-05-13
 tags:
  - MySQL
-categories:
  - 数据库
 ---
 ## 需求背景

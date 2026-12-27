@@ -1,4 +1,5 @@
 ---
+categories: 技术笔记
 isTimeLine: true
 title: Git基础命令
 description: 最近更新⏰ 2024-12-20：git stash

@@ -1,5 +1,5 @@
 ---
-hidden: true
+publish: false
 readingTime: false
 date: false
 author: false

@@ -1,10 +1,10 @@
 ---
+categories: 技术笔记
 isTimeLine: true
 title: FFmpeg批量音频提取
 date: 2022-03-15
 tags:
  - FFmpeg
-categories:
  - 编程
 ---
 # [FFmpeg安装](https://www.jianshu.com/p/2b609afb9800)

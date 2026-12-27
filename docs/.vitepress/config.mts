@@ -1,3 +1,4 @@
+import { fileURLToPath } from "node:url";
 import { defineConfig } from "vitepress";
 import { UmamiPlugin } from 'vitepress-plugin-umami'
 // 导入主题的配置
@@ -67,45 +68,48 @@ export default defineConfig({
         link: "/"
       },
       {
-        text: "编程",
+        text: "技术笔记",
+        activeMatch: "^/(coding|db|ops|debug)/|^/ai/debug/openlist",
         items: [
-          { text: "Java", link: "/coding/java/" },
-          { text: "Shell", link: "/coding/shell/" },
+          {
+            text: "开发",
+            items: [
+              { text: "编程与脚本", link: "/coding/" },
+              { text: "数据库", link: "/db/" },
+            ]
+          },
+          {
+            text: "工程",
+            items: [
+              { text: "开发工具", link: "/ops/tools" },
+              { text: "系统与运维", link: "/ops/" },
+            ]
+          },
+          {
+            text: "实践",
+            items: [
+              { text: "逆向与调试", link: "/debug/" },
+              { text: "自托管与折腾", link: "/ai/debug/openlist" },
+            ]
+          },
         ]
       },
       {
-        text: "人工智能",
+        text: "AI 探索",
+        activeMatch: "^/ai/(?!debug/openlist)",
         items: [
-          { text: "AI提示词", link: "/ai/prompt/" },
-          { text: "Rag", link: "/ai/rag/" },
-          { text: "AI Debug记录", link: "/ai/debug/" }
+          { text: "提示词", link: "/ai/prompt/" },
+          { text: "知识库与检索", link: "/ai/rag/" },
+          { text: "AI 实践", link: "/ai/debug/" },
         ]
       },
       {
-        text: "数据库",
-        items: [
-          { text: "MySql", link: "/db/mysql/" },
-          { text: "PostgreSQL", link: "/db/postgresql/" }
-        ]
+        text: "日常随笔",
+        link: "/life/",
+        activeMatch: "^/life/"
       },
       {
-        text: "运维工具",
-        items: [
-          { text: "Docker", link: "/ops/docker/" },
-          { text: "Git", link: "/ops/git/" },
-          { text: "Linux", link: "/ops/linux/" },
-          { text: "Node", link: "/ops/node/" },
-        ]
-      },
-      {
-        text: "调试工具",
-        items: [
-          { text: "Android 逆向", link: "/debug/android/" },
-          { text: "小程序逆向", link: "/debug/miniprogram/" }
-        ]
-      },
-      {
-        text: "个人服务",
+        text: "工具箱",
         items: [
           { text: "HubProxy", link: SERVICES.hubproxy },
           { text: "个人标签图床", link: SERVICES.imgTagbed },
@@ -127,6 +131,12 @@ export default defineConfig({
     ],
   },
   vite: {
+    resolve: {
+      alias: {
+        // 主题入口未导出筛选状态，复用 BlogList 和侧栏标签共用的 composables。
+        "@blog-state": fileURLToPath(new URL("./dist/composables/config/blog.mjs", import.meta.resolve("@sugarat/theme/package.json"))),
+      }
+    },
     plugins: [
       UmamiPlugin({
         websiteId: process.env.VITE_UMAMI_WEBSITE_ID || '', // 替换为您的 Umami 网站 ID

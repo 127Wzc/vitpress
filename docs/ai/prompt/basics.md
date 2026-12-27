@@ -1,4 +1,5 @@
 ---
+categories: AI 探索
 isTimeLine: true
 date: 2025-09-19
 title: '基础与技巧'

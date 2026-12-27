@@ -1,4 +1,5 @@
 ---
+categories: 技术笔记
 isTimeLine: true
 title: 小程序逆向工具
 description: 微信小程序 wxapkg 反编译工具对比与使用指南

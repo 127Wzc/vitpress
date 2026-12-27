@@ -13,3 +13,11 @@ blog:
  inspiringTimeout: 3000
  pageSize: 6
 ---
+
+<script setup>
+import HomeCategories from './.vitepress/theme/HomeCategories.vue'
+</script>
+
+<ClientOnly>
+  <HomeCategories />
+</ClientOnly>

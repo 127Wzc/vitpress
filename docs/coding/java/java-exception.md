@@ -1,4 +1,5 @@
 ---
+categories: 技术笔记
 isTimeLine: true
 title: 异常汇总
 date: 2022-05-24

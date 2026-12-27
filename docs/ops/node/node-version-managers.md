@@ -1,4 +1,5 @@
 ---
+categories: 技术笔记
 isTimeLine: true
 title: Node版本管理工具
 description: 'nvm、n 与 fnm 的使用方式、跨平台支持、项目自动切换和常见隐患'

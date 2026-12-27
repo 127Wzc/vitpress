@@ -1,10 +1,10 @@
 ---
+categories: 技术笔记
 isTimeLine: true
 title: MySQL不同类型字段查询/联表时精度丢失
 date: 2025-02-24
 tags:
  - MySQL
-categories:
  - 数据库
 ---
 

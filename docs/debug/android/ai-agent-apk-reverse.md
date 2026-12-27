@@ -1,4 +1,5 @@
 ---
+categories: 技术笔记
 isTimeLine: true
 title: 用 AI 智能体拆掉一个 APK 的三道权限闸门
 description: 一次「智能体自己动手」的 APK 逆向：从一句拒绝文案定位到唯一状态对象，落到等长字节码补丁，最后固化成一条命令。只谈思路与工具配合。
