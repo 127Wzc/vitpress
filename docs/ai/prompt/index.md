@@ -5,7 +5,7 @@ date: false
 author: false
 ---
 
-# Prompt 工程
+# 提示词与模板
 
 Prompt工程是AI时代的重要技能，通过精心设计的提示词来引导AI模型产生更好的输出结果。
 

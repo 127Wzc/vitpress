@@ -5,7 +5,7 @@ date: false
 author: false
 ---
 
-# 逆向与调试
+# 逆向分析
 
 ## Android
 

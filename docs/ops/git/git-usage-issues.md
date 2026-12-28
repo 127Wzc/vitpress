@@ -1,11 +1,10 @@
 ---
-categories: 技术笔记
+categories: 开发工具
 isTimeLine: true
 title: Git使用问题汇总
 description: 最近更新⏰ 2024-02-25：多Host密钥配置
 date: 2024-12-20
-tag: 
- - Git
+tag: ['Git', 'SSH']
 ---
 
 # Git使用问题汇总

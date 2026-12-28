@@ -1,16 +1,10 @@
 ---
-categories: 技术笔记
+categories: 开发工具
 isTimeLine: true
 title: Node版本管理工具
 description: 'nvm、n 与 fnm 的使用方式、跨平台支持、项目自动切换和常见隐患'
 date: 2026-06-17
-tag:
- - Node
- - Ubuntu
- - Linux
- - nvm
- - n
- - fnm
+tag: ['Node.js', 'Linux', 'Ubuntu', 'nvm', 'n', 'fnm']
 ---
 
 # Node版本管理工具

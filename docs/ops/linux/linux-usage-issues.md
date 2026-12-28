@@ -1,12 +1,10 @@
 ---
-categories: 技术笔记
+categories: 系统运维
 isTimeLine: true
 title: Linux使用问题汇总
 description: '最近更新⏰ 2025-01-05：shell命令出现`bash: /dev/fd/63:`'
 date: 2025-01-05
-tag: 
- - Linux
- - Ubuntu
+tag: ['Linux', 'Ubuntu', 'Shell']
 ---
 
 # Linux使用问题汇总

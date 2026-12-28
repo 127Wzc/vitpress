@@ -1,5 +1,5 @@
 ---
-categories: AI 探索
+categories: 人工智能
 isTimeLine: true
 date: 2026-10-10
 title: '向量相似度与索引算法对比'

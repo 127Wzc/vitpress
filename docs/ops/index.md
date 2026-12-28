@@ -5,7 +5,7 @@ date: false
 author: false
 ---
 
-# 系统与运维
+# 系统运维
 
 ## Linux
 

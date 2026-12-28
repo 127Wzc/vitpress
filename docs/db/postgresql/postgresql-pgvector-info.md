@@ -1,13 +1,10 @@
 ---
-categories: 技术笔记
+categories: 数据库
 isTimeLine: true
 title: 向量数据库pgvector基础介绍
 description: 最近更新⏰ 2025-06-12：记录向量数据库使用
 date: 2025-06-12
-tags:
- - PostgreSQL
- - 数据库
- - pgvector
+tag: ['PostgreSQL', 'pgvector', '向量检索', 'AI']
 ---
 ## 向量数据库pgvector基础介绍
 

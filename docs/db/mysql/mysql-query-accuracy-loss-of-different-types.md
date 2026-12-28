@@ -1,11 +1,9 @@
 ---
-categories: 技术笔记
+categories: 数据库
 isTimeLine: true
 title: MySQL不同类型字段查询/联表时精度丢失
 date: 2025-02-24
-tags:
- - MySQL
- - 数据库
+tag: ['MySQL', '类型转换', '精度丢失']
 ---
 
 ## 问题描述

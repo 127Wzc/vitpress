@@ -1,12 +1,11 @@
 ---
-categories: 技术笔记
+categories: 开发工具
 isTimeLine: true
 title: Git基础命令
 description: 最近更新⏰ 2024-12-20：git stash
 sticky: 10
 date: 2024-12-20
-tag: 
- - Git
+tag: ['Git']
 ---
 
 # Git基础命令

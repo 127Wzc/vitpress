@@ -1,11 +1,11 @@
 ---
-categories: AI 探索
+categories: 人工智能
 isTimeLine: true
 date: 2025-09-19
 title: '基础与技巧'
 description: '保留关键基本概念与高频实用技巧，快速上手且可直接复用'
 cover: false
-tag: ['AI', 'Prompt基础', 'Prompt技巧']
+tag: ['AI', '提示词']
 readingTime: true
 recommend: 1
 ---

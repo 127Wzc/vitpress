@@ -1,17 +1,10 @@
 ---
-categories: 技术笔记
+categories: 逆向分析
 isTimeLine: true
 title: Android 14 Flutter 应用抓包与逆向实战
 description: 基于 Reqable + Magisk + Frida，对 Android 14 上的 Flutter 应用进行 SSL 绕过、抓包与关键鉴权参数逆向的实战记录。
 date: 2026-04-08
-tag:
- - Android
- - Flutter
- - SSL Pinning
- - 抓包
- - Frida
- - Magisk
- - Reqable
+tag: ['Android', 'Flutter', 'SSL Pinning', '抓包', 'Frida', 'Magisk', 'Reqable']
 ---
 
 # Android 14 Flutter 应用抓包与逆向实战

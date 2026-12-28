@@ -1,10 +1,9 @@
 ---
-categories: 技术笔记
+categories: 编程开发
 isTimeLine: true
 title: 异常汇总
 date: 2022-05-24
-tag: 
- - Java
+tag: ['Java', '集合']
 ---
 # 异常汇总
 

@@ -1,11 +1,11 @@
 ---
-categories: AI 探索
+categories: 人工智能
 isTimeLine: true
 date: 2025-09-19
 title: '优化与案例'
 description: '将优化思路与真实案例合并展示，直接用示例说明如何改进'
 cover: false
-tag: ['AI', 'Prompt优化', 'Prompt模板']
+tag: ['AI', '提示词', '提示词优化']
 readingTime: true
 recommend: 2
 ---

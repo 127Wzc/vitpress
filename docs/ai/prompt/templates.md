@@ -1,11 +1,11 @@
 ---
-categories: AI 探索
+categories: 人工智能
 isTimeLine: true
 date: 2025-09-19
 title: 'Prompt 模板'
 description: '收集各种场景下的实用Prompt模板，包括通用模板、专业领域模板和优化技巧模板'
 cover: false
-tag: ['Prompt模板']
+tag: ['AI', '提示词', '模板']
 readingTime: true
 sticky: 3
 recommend: 3

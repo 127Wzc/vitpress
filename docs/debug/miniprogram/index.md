@@ -1,12 +1,10 @@
 ---
-categories: 技术笔记
+categories: 逆向分析
 isTimeLine: true
 title: 小程序逆向工具
 description: 微信小程序 wxapkg 反编译工具对比与使用指南
 date: 2026-01-14
-tag:
- - WeChat
- - 逆向
+tag: ['微信小程序', 'wxapkg']
 ---
 
 # 小程序逆向工具

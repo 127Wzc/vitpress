@@ -1,12 +1,9 @@
 ---
-categories: 技术笔记
+categories: 编程开发
 isTimeLine: true
 title: 批量查找文件内容并做替换
 date: 2024-12-23
-tags:
- - Shell
- - Ubuntu
- - Linux
+tag: ['Shell', 'Linux', 'Ubuntu']
 ---
 
 #示例

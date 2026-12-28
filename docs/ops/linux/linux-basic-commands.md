@@ -1,11 +1,10 @@
 ---
-categories: 技术笔记
+categories: 系统运维
 isTimeLine: true
 title: Linux常用指令
 description: 最近更新⏰ 2025-01-05：grep介绍
 date: 2025-01-05
-tag: 
- - Linux
+tag: ['Linux', 'Shell']
 ---
 
 # Linux常用指令

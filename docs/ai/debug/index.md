@@ -5,7 +5,7 @@ date: false
 author: false
 ---
 
-# AI 实践
+# 排障实录
 
 记录用 AI 排查问题、分析代码的过程。
 
